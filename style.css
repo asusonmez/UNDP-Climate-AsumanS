@@ -1,0 +1,16 @@
+.flow-lines {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.flow-lines path {
+    fill: none;
+    stroke: #9bb7d4;
+    stroke-width: 2;
+    stroke-dasharray: 6 6;
+}
